@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Communion Class</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --gold: #b8860b;
+      --gold-light: #d4a843;
+      --cream: #faf6ef;
+      --cream-dark: #f0e8d8;
+      --wine: #722f37;
+      --text: #3a2e28;
+      --text-light: #6b5b52;
+    }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem 4rem;
+      background: linear-gradient(180deg, #f5ece0 0%, var(--cream) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '✦';
+      position: absolute;
+      top: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.2rem;
+      color: var(--gold);
+      letter-spacing: 1rem;
+    }
+
+    .cross {
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.4rem, 6vw, 3.8rem);
+      font-weight: 700;
+      color: var(--wine);
+      letter-spacing: 0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero .subtitle {
+      font-size: 1.1rem;
+      color: var(--text-light);
+      font-style: italic;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 2rem auto;
+      border: none;
+    }
+
+    /* ── Sections ── */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 2rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    section h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--wine);
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--gold-light);
+    }
+
+    /* ── Schedule Cards ── */
+    .schedule-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .schedule-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem 1.8rem;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 2px 12px rgba(58, 46, 40, 0.06);
+    }
+
+    .schedule-card .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .schedule-card .value {
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    /* ── Prayer Cards ── */
+    .prayer-list {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .prayer-card {
+      background: white;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 2px 12px rgba(58, 46, 40, 0.06);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .prayer-card::before {
+      content: '☩';
+      position: absolute;
+      top: 1rem;
+      right: 1.2rem;
+      font-size: 1.1rem;
+      color: var(--gold-light);
+      opacity: 0.5;
+    }
+
+    .prayer-card h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--wine);
+      margin-bottom: 0.8rem;
+    }
+
+    .prayer-card p {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      line-height: 1.85;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 2.5rem 2rem;
+      border-top: 1px solid var(--cream-dark);
+      color: var(--text-light);
+      font-size: 0.85rem;
+      font-style: italic;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 600px) {
+      .hero { padding: 3.5rem 1.5rem 3rem; }
+      .container { padding: 0 1.2rem 3rem; }
+      .schedule-card, .prayer-card { padding: 1.2rem 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <span class="cross">✝</span>
+    <h1>First Communion Class</h1>
+    <p class="subtitle">Preparing to receive the Body of Christ</p>
+    <hr class="divider">
+  </header>
+
+  <main class="container">
+
+    <!-- ── Schedule & Location ── -->
+    <section>
+      <h2>Class Schedule &amp; Location</h2>
+      <div class="schedule-grid">
+        <div class="schedule-card">
+          <div class="label">When</div>
+          <div class="value">Sundays, 10:00 AM – 11:00 AM</div>
+        </div>
+        <div class="schedule-card">
+          <div class="label">Where</div>
+          <div class="value">Parish Hall, Room 3</div>
+        </div>
+        <div class="schedule-card">
+          <div class="label">First Communion Date</div>
+          <div class="value">To Be Announced</div>
+        </div>
+        <div class="schedule-card">
+          <div class="label">What to Bring</div>
+          <div class="value">Bible, notebook, and a pencil</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Prayers to Memorize ── -->
+    <section>
+      <h2>Prayers to Memorize</h2>
+      <div class="prayer-list">
+
+        <div class="prayer-card">
+          <h3>Our Father</h3>
+          <p>
+            Our Father, who art in heaven, hallowed be thy name;
+            thy kingdom come, thy will be done, on earth as it is in heaven.
+            Give us this day our daily bread, and forgive us our trespasses,
+            as we forgive those who trespass against us;
+            and lead us not into temptation, but deliver us from evil. Amen.
+          </p>
+        </div>
+
+        <div class="prayer-card">
+          <h3>Hail Mary</h3>
+          <p>
+            Hail Mary, full of grace, the Lord is with thee.
+            Blessed art thou among women, and blessed is the fruit of thy womb, Jesus.
+            Holy Mary, Mother of God, pray for us sinners,
+            now and at the hour of our death. Amen.
+          </p>
+        </div>
+
+        <div class="prayer-card">
+          <h3>Glory Be</h3>
+          <p>
+            Glory be to the Father, and to the Son, and to the Holy Spirit,
+            as it was in the beginning, is now, and ever shall be, world without end. Amen.
+          </p>
+        </div>
+
+        <div class="prayer-card">
+          <h3>Act of Contrition</h3>
+          <p>
+            O my God, I am heartily sorry for having offended Thee,
+            and I detest all my sins because of Thy just punishments,
+            but most of all because they offend Thee, my God,
+            who art all good and deserving of all my love.
+            I firmly resolve, with the help of Thy grace,
+            to sin no more and to avoid the near occasions of sin. Amen.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>May God bless our students on their journey to the Eucharist.</p>
+  </footer>
+
+</body>
+</html>
